@@ -1,0 +1,129 @@
+# 2022-05-27 Wolfgang Huber
+# Previously, these data were loaded from the 'networksis' package on CRAN via 'data("finch")'.
+# However, since recently, the package is no longer on CRAN. I downloaded the archived version, unpacked it, and opened the file finch.RData
+# I then created this file by
+#    library("network"); readr::write_csv(as.data.frame.network(finch), file = 'finch.csv')
+#
+.tail,.head
+C,Large ground finch
+D,Large ground finch
+E,Large ground finch
+F,Large ground finch
+G,Large ground finch
+H,Large ground finch
+I,Large ground finch
+J,Large ground finch
+L,Large ground finch
+M,Large ground finch
+N,Large ground finch
+O,Large ground finch
+P,Large ground finch
+Q,Large ground finch
+A,Medium ground finch
+B,Medium ground finch
+C,Medium ground finch
+D,Medium ground finch
+E,Medium ground finch
+F,Medium ground finch
+G,Medium ground finch
+H,Medium ground finch
+I,Medium ground finch
+J,Medium ground finch
+L,Medium ground finch
+N,Medium ground finch
+O,Medium ground finch
+A,Small ground finch
+B,Small ground finch
+C,Small ground finch
+D,Small ground finch
+E,Small ground finch
+F,Small ground finch
+G,Small ground finch
+H,Small ground finch
+I,Small ground finch
+J,Small ground finch
+K,Small ground finch
+L,Small ground finch
+N,Small ground finch
+O,Small ground finch
+C,Sharp-beaked ground finch
+D,Sharp-beaked ground finch
+E,Sharp-beaked ground finch
+H,Sharp-beaked ground finch
+J,Sharp-beaked ground finch
+L,Sharp-beaked ground finch
+M,Sharp-beaked ground finch
+O,Sharp-beaked ground finch
+P,Sharp-beaked ground finch
+Q,Sharp-beaked ground finch
+A,Cactus ground finch
+B,Cactus ground finch
+C,Cactus ground finch
+E,Cactus ground finch
+F,Cactus ground finch
+G,Cactus ground finch
+H,Cactus ground finch
+I,Cactus ground finch
+J,Cactus ground finch
+L,Cactus ground finch
+N,Cactus ground finch
+O,Cactus ground finch
+K,Large cactus ground finch
+M,Large cactus ground finch
+C,Large tree finch
+D,Large tree finch
+E,Large tree finch
+F,Large tree finch
+G,Large tree finch
+H,Large tree finch
+I,Large tree finch
+L,Large tree finch
+N,Large tree finch
+O,Large tree finch
+L,Medium tree finch
+C,Small tree finch
+D,Small tree finch
+E,Small tree finch
+F,Small tree finch
+G,Small tree finch
+H,Small tree finch
+I,Small tree finch
+J,Small tree finch
+L,Small tree finch
+O,Small tree finch
+C,Vegetarian finch
+D,Vegetarian finch
+E,Vegetarian finch
+F,Vegetarian finch
+G,Vegetarian finch
+H,Vegetarian finch
+I,Vegetarian finch
+J,Vegetarian finch
+L,Vegetarian finch
+N,Vegetarian finch
+O,Vegetarian finch
+C,Woodpecker finch
+D,Woodpecker finch
+E,Woodpecker finch
+G,Woodpecker finch
+H,Woodpecker finch
+J,Woodpecker finch
+C,Mangrove finch
+D,Mangrove finch
+A,Warbler finch
+B,Warbler finch
+C,Warbler finch
+D,Warbler finch
+E,Warbler finch
+F,Warbler finch
+G,Warbler finch
+H,Warbler finch
+I,Warbler finch
+J,Warbler finch
+K,Warbler finch
+L,Warbler finch
+M,Warbler finch
+N,Warbler finch
+O,Warbler finch
+P,Warbler finch
+Q,Warbler finch
